@@ -87,7 +87,7 @@ This project is developed and maintained by:
 
 <div align="center">
 
-### [Manz4VPS](https://github.com/console-25)
+### [Console](https://github.com/console-25)
 
 [![Github](https://img.shields.io/badge/Github-Console-black?style=flat&logo=github)](https://github.com/console-25)
 
