@@ -7,9 +7,9 @@ shopt -s nullglob
 
 while true; do
 clear
-echo "========================================="
-echo "          VIRTUAL SYSTEM PANEL (MANZ4VPS)"
-echo "========================================="
+echo "==================================================="
+echo "          VIRTUAL SYSTEM PANEL (CONSOLE)           "
+echo "==================================================="
 echo "1. Run New Windows"
 echo "2. Run Ubuntu Desktop (VNC)"
 echo "3. View Active Windows"
